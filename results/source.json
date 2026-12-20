@@ -1,0 +1,117 @@
+{
+  "2021": {
+    "rows": 49922,
+    "sha256": "4fa691f7e5db3c4ddb61b244f221e993779380166ed6cd20da7673a5bf3cc176",
+    "missing": {
+      "yardline_100": 3567,
+      "ydstogo": 0,
+      "game_seconds_remaining": 4,
+      "score_differential": 2735,
+      "season": 0,
+      "game_id": 0,
+      "play_id": 0,
+      "posteam": 2735,
+      "defteam": 2735,
+      "qtr": 0,
+      "down": 8022,
+      "timeout": 1502,
+      "penalty": 1502,
+      "qb_kneel": 0,
+      "qb_spike": 0,
+      "play_type": 1452
+    },
+    "duplicates": 0
+  },
+  "2022": {
+    "rows": 49434,
+    "sha256": "0016adff5a7aa07463042cabea026fd2e002d2fa013f54ee7a4650b90181e59f",
+    "missing": {
+      "yardline_100": 3538,
+      "ydstogo": 0,
+      "game_seconds_remaining": 0,
+      "score_differential": 2723,
+      "season": 0,
+      "game_id": 0,
+      "play_id": 0,
+      "posteam": 2723,
+      "defteam": 2723,
+      "qtr": 0,
+      "down": 7830,
+      "timeout": 1493,
+      "penalty": 1493,
+      "qb_kneel": 0,
+      "qb_spike": 0,
+      "play_type": 1440
+    },
+    "duplicates": 0
+  },
+  "2023": {
+    "rows": 49665,
+    "sha256": "9e829a9dc15d240de5254e4c1dc965507a980bc30db59ec80293505c09c0005f",
+    "missing": {
+      "yardline_100": 3460,
+      "ydstogo": 0,
+      "game_seconds_remaining": 5,
+      "score_differential": 2638,
+      "season": 0,
+      "game_id": 0,
+      "play_id": 0,
+      "posteam": 2638,
+      "defteam": 2638,
+      "qtr": 0,
+      "down": 7740,
+      "timeout": 1488,
+      "penalty": 1488,
+      "qb_kneel": 0,
+      "qb_spike": 0,
+      "play_type": 1443
+    },
+    "duplicates": 0
+  },
+  "2024": {
+    "rows": 49492,
+    "sha256": "21965d501d33380e2f20a0b3330be18317c0111eb22e0b58e06f58c8dbc628d9",
+    "missing": {
+      "yardline_100": 3542,
+      "ydstogo": 0,
+      "game_seconds_remaining": 5,
+      "score_differential": 2713,
+      "season": 0,
+      "game_id": 0,
+      "play_id": 0,
+      "posteam": 2713,
+      "defteam": 2713,
+      "qtr": 0,
+      "down": 8009,
+      "timeout": 1517,
+      "penalty": 1517,
+      "qb_kneel": 0,
+      "qb_spike": 0,
+      "play_type": 1446
+    },
+    "duplicates": 0
+  },
+  "2025": {
+    "rows": 48771,
+    "sha256": "2630195f81ef6ddbcc163fd9167eff2ea7a6a0a2bfc38fefbaaa59e7f5897321",
+    "missing": {
+      "yardline_100": 3548,
+      "ydstogo": 0,
+      "game_seconds_remaining": 4,
+      "score_differential": 2729,
+      "season": 0,
+      "game_id": 0,
+      "play_id": 0,
+      "posteam": 2729,
+      "defteam": 2729,
+      "qtr": 0,
+      "down": 7993,
+      "timeout": 1511,
+      "penalty": 1511,
+      "qb_kneel": 0,
+      "qb_spike": 0,
+      "play_type": 1445
+    },
+    "duplicates": 0
+  }
+}
